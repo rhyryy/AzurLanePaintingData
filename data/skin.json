@@ -75,32 +75,6 @@
       "name": "唐斯.改"
     }
   },
-  "gelideli": {
-    "gelideli": {
-      "painting": "gelideli",
-      "name": "格里德利"
-    },
-    "gelideli_2": {
-      "painting": "gelideli_2",
-      "name": "圣诞摄影会！"
-    }
-  },
-  "keleiwen": {
-    "keleiwen": {
-      "painting": "keleiwen",
-      "name": "克雷文"
-    },
-    "keleiwen_2": {
-      "painting": "keleiwen_2",
-      "name": "操场边的拉拉队长"
-    }
-  },
-  "maikaoer": {
-    "maikaoer": {
-      "painting": "maikaoer",
-      "name": "麦考尔"
-    }
-  },
   "moli": {
     "moli": {
       "painting": "moli",
@@ -109,12 +83,6 @@
     "moli_g": {
       "painting": "moli_g",
       "name": "莫里.改"
-    }
-  },
-  "fulaiche": {
-    "fulaiche": {
-      "painting": "fulaiche",
-      "name": "弗莱彻"
     }
   },
   "bote": {
@@ -135,12 +103,6 @@
     "aosiben_g": {
       "painting": "aosiben_g",
       "name": "查尔斯·奥斯本.改"
-    }
-  },
-  "saqieer": {
-    "saqieer": {
-      "painting": "saqieer",
-      "name": "撒切尔"
     }
   },
   "aolike": {
@@ -171,100 +133,6 @@
       "name": "万圣兔兔美少女！"
     }
   },
-  "lafei": {
-    "lafei": {
-      "painting": "lafei",
-      "name": "拉菲"
-    },
-    "lafei_2": {
-      "painting": "lafei_2",
-      "name": "33娘"
-    },
-    "lafei_3": {
-      "painting": "lafei_3",
-      "name": "雪兔与苹果糖"
-    },
-    "lafei_4": {
-      "painting": "lafei_4",
-      "name": "白兔迎春"
-    },
-    "lafei_5": {
-      "painting": "lafei_5",
-      "name": "兔兔店员？"
-    },
-    "lafei_8": {
-      "painting": "lafei_8",
-      "name": "野餐奇遇？"
-    },
-    "lafei_6": {
-      "painting": "lafei_6",
-      "name": "兔兔偶像·提不起劲"
-    },
-    "lafei_9": {
-      "painting": "lafei_9",
-      "name": "大扫除的始末"
-    },
-    "lafei_h": {
-      "painting": "lafei_h",
-      "name": "白兔与誓约"
-    },
-    "lafei_g": {
-      "painting": "lafei_g",
-      "name": "拉菲.改"
-    },
-    "lafei_11": {
-      "painting": "lafei_11",
-      "name": "鸡肉卷，还有倦意…"
-    },
-    "lafei_10": {
-      "painting": "lafei_10",
-      "name": "末日沉眠…"
-    },
-    "lafei_12": {
-      "painting": "lafei_12",
-      "name": "白日慵懒"
-    }
-  },
-  "ximusi": {
-    "ximusi": {
-      "painting": "ximusi",
-      "name": "西姆斯"
-    },
-    "ximusi_g": {
-      "painting": "ximusi_g",
-      "name": "西姆斯.改"
-    }
-  },
-  "haman": {
-    "haman": {
-      "painting": "haman",
-      "name": "哈曼"
-    },
-    "haman_2": {
-      "painting": "haman_2",
-      "name": "小小的夏日战争"
-    },
-    "haman_3": {
-      "painting": "haman_3",
-      "name": "舞会的傲娇妖精"
-    },
-    "haman_4": {
-      "painting": "haman_4",
-      "name": "兽耳喵喵拳！"
-    },
-    "haman_5": {
-      "painting": "haman_5",
-      "name": "圣诞Surprise！"
-    },
-    "haman_6": {
-      "painting": "haman_6",
-      "name": "Blushing Fellow"
-    },
-    "haman_g": {
-      "painting": "haman_g",
-      "name": "哈曼.改"
-    }
-  },
   "aierdeliqi": {
     "aierdeliqi": {
       "painting": "aierdeliqi",
@@ -293,6 +161,10 @@
     "aierdeliqi_8": {
       "painting": "aierdeliqi_8",
       "name": "美好的放学时刻"
+    },
+    "aierdeliqi_9": {
+      "painting": "aierdeliqi_9",
+      "name": "金月桂香"
     },
     "aierdeliqi_h": {
       "painting": "aierdeliqi_h",
@@ -533,6 +405,10 @@
     "yinggelahan_2": {
       "painting": "yinggelahan_2",
       "name": "饮品研究员？"
+    },
+    "yinggelahan_3": {
+      "painting": "yinggelahan_3",
+      "name": "漫游微缩世界"
     }
   },
   "bulisituoer": {
@@ -595,6 +471,10 @@
     "mile_2": {
       "painting": "mile_2",
       "name": "叛逆试验体M01"
+    },
+    "mile_3": {
+      "painting": "mile_3",
+      "name": "幽幽桥上，坏坏来袭！"
     }
   },
   "kelalunsi": {
@@ -829,6 +709,10 @@
     "shengluyisi_5": {
       "painting": "shengluyisi_5",
       "name": "邮轮上的诱人午后"
+    },
+    "shengluyisi_g": {
+      "painting": "shengluyisi_g",
+      "name": "圣路易斯·改"
     }
   },
   "mengbiliai": {
@@ -1059,6 +943,10 @@
     "fage_2": {
       "painting": "fage_2",
       "name": "纯白热潮"
+    },
+    "fage_3": {
+      "painting": "fage_3",
+      "name": "专属特派服务"
     }
   },
   "shengtafei": {
@@ -1107,50 +995,10 @@
       "name": "盐湖城"
     }
   },
-  "beianpudun": {
-    "beianpudun": {
-      "painting": "beianpudun",
-      "name": "北安普敦"
-    }
-  },
-  "zhijiage": {
-    "zhijiage": {
-      "painting": "zhijiage",
-      "name": "芝加哥"
-    }
-  },
   "xiusidun": {
     "xiusidun": {
       "painting": "xiusidun",
       "name": "休斯敦"
-    }
-  },
-  "botelan": {
-    "botelan": {
-      "painting": "botelan",
-      "name": "波特兰"
-    },
-    "botelan_2": {
-      "painting": "botelan_2",
-      "name": "与印第一起的校园生活"
-    },
-    "botelan_g": {
-      "painting": "botelan_g",
-      "name": "波特兰.改"
-    }
-  },
-  "bolisi": {
-    "bolisi": {
-      "painting": "bolisi",
-      "name": "印第安纳波利斯"
-    },
-    "bolisi_2": {
-      "painting": "bolisi_2",
-      "name": "与姐姐一起的校园生活？"
-    },
-    "bolisi_3": {
-      "painting": "bolisi_3",
-      "name": "环城之夜"
     }
   },
   "asituoliya": {
@@ -1217,6 +1065,10 @@
     "xinaoerliang_2": {
       "painting": "xinaoerliang_2",
       "name": "沉醉的干杯之夜"
+    },
+    "xinaoerliang_3": {
+      "painting": "xinaoerliang_3",
+      "name": "深夜的亲密触诊"
     }
   },
   "mingniabolisi": {
@@ -1587,32 +1439,6 @@
       "name": "予你的镜头"
     }
   },
-  "changdao": {
-    "changdao": {
-      "painting": "changdao",
-      "name": "长岛"
-    },
-    "changdao_2": {
-      "painting": "changdao_2",
-      "name": "干物三连！"
-    },
-    "changdao_3": {
-      "painting": "changdao_3",
-      "name": "L.I.@万圣限时直播中"
-    },
-    "changdao_4": {
-      "painting": "changdao_4",
-      "name": "可靠的接待员？"
-    },
-    "changdao_5": {
-      "painting": "changdao_5",
-      "name": "红包，多多益善！"
-    },
-    "changdao_g": {
-      "painting": "changdao_g",
-      "name": "长岛.改"
-    }
-  },
   "boge": {
     "boge": {
       "painting": "boge",
@@ -1777,24 +1603,6 @@
       "name": "雨霁于心晴之时"
     }
   },
-  "dahuangfeng": {
-    "dahuangfeng": {
-      "painting": "dahuangfeng",
-      "name": "大黄蜂"
-    },
-    "dahuangfeng_2": {
-      "painting": "dahuangfeng_2",
-      "name": "Bubbly Anniversary！"
-    },
-    "dahuangfeng_3": {
-      "painting": "dahuangfeng_3",
-      "name": "美味生活！"
-    },
-    "dahuangfeng_4": {
-      "painting": "dahuangfeng_4",
-      "name": "应援即是正义！"
-    }
-  },
   "hufeng": {
     "hufeng": {
       "painting": "hufeng",
@@ -1859,6 +1667,10 @@
     "yuekechengii_4": {
       "painting": "yuekechengii_4",
       "name": "交错的温柔时光"
+    },
+    "yuekechengii_5": {
+      "painting": "yuekechengii_5",
+      "name": "绮梦安然"
     }
   },
   "wuwei": {
@@ -2165,20 +1977,6 @@
       "name": "女忍者的危险综艺秀"
     }
   },
-  "nvjiang": {
-    "nvjiang": {
-      "painting": "nvjiang",
-      "name": "女将"
-    },
-    "nvjiang_2": {
-      "painting": "nvjiang_2",
-      "name": "小小的管弦乐队"
-    },
-    "nvjiang_g": {
-      "painting": "nvjiang_g",
-      "name": "女将.改"
-    }
-  },
   "akasita": {
     "akasita": {
       "painting": "akasita",
@@ -2231,56 +2029,6 @@
       "name": "大斗犬"
     }
   },
-  "huixing": {
-    "huixing": {
-      "painting": "huixing",
-      "name": "彗星"
-    },
-    "huixing_g": {
-      "painting": "huixing_g",
-      "name": "彗星.改"
-    }
-  },
-  "xinyue": {
-    "xinyue": {
-      "painting": "xinyue",
-      "name": "新月"
-    },
-    "xinyue_g": {
-      "painting": "xinyue_g",
-      "name": "新月.改"
-    }
-  },
-  "xiaotiane": {
-    "xiaotiane": {
-      "painting": "xiaotiane",
-      "name": "小天鹅"
-    },
-    "xiaotiane_2": {
-      "painting": "xiaotiane_2",
-      "name": "海滨的十字星"
-    },
-    "xiaotiane_3": {
-      "painting": "xiaotiane_3",
-      "name": "圣夜的赞美诗"
-    },
-    "xiaotiane_5": {
-      "painting": "xiaotiane_5",
-      "name": "冬日的约会"
-    },
-    "xiaotiane_4": {
-      "painting": "xiaotiane_4",
-      "name": "女仆体验周？"
-    },
-    "xiaotiane_6": {
-      "painting": "xiaotiane_6",
-      "name": "皇家应援曲"
-    },
-    "xiaotiane_g": {
-      "painting": "xiaotiane_g",
-      "name": "小天鹅.改"
-    }
-  },
   "huti": {
     "huti": {
       "painting": "huti",
@@ -2289,20 +2037,6 @@
     "huti_g": {
       "painting": "huti_g",
       "name": "狐提.改"
-    }
-  },
-  "mingyunnvshen": {
-    "mingyunnvshen": {
-      "painting": "mingyunnvshen",
-      "name": "命运女神"
-    },
-    "mingyunnvshen_2": {
-      "painting": "mingyunnvshen_2",
-      "name": "晴空下的命运丝线"
-    },
-    "mingyunnvshen_g": {
-      "painting": "mingyunnvshen_g",
-      "name": "命运女神.改"
     }
   },
   "gelunweier": {
@@ -2369,66 +2103,6 @@
     "lieren": {
       "painting": "lieren",
       "name": "猎人"
-    }
-  },
-  "biaoqiang": {
-    "biaoqiang": {
-      "painting": "biaoqiang",
-      "name": "标枪"
-    },
-    "biaoqiang_2": {
-      "painting": "biaoqiang_2",
-      "name": "22娘"
-    },
-    "biaoqiang_3": {
-      "painting": "biaoqiang_3",
-      "name": "沙滩野餐会"
-    },
-    "biaoqiang_4": {
-      "painting": "biaoqiang_4",
-      "name": "一起成为服务生！"
-    },
-    "biaoqiang_5": {
-      "painting": "biaoqiang_5",
-      "name": "微速前进！"
-    },
-    "biaoqiang_7": {
-      "painting": "biaoqiang_7",
-      "name": "枕头大战！"
-    },
-    "biaoqiang_6": {
-      "painting": "biaoqiang_6",
-      "name": "王道偶像·元气120！"
-    },
-    "biaoqiang_8": {
-      "painting": "biaoqiang_8",
-      "name": "成就达成？！"
-    },
-    "biaoqiang_h": {
-      "painting": "biaoqiang_h",
-      "name": "幸福纯白"
-    },
-    "biaoqiang_g": {
-      "painting": "biaoqiang_g",
-      "name": "标枪.改"
-    },
-    "biaoqiang_9": {
-      "painting": "biaoqiang_9",
-      "name": "夜宴的新风格？"
-    },
-    "biaoqiang_10": {
-      "painting": "biaoqiang_10",
-      "name": "标枪"
-    }
-  },
-  "tianhou": {
-    "tianhou": {
-      "painting": "tianhou",
-      "name": "天后"
-    },
-    "tianhou_2": {
-      "painting": "tianhou_2",
-      "name": "美味的祭典？"
     }
   },
   "xixuegui": {
@@ -2657,6 +2331,10 @@
     "daiduo_2": {
       "painting": "daiduo_2",
       "name": "多愁的BIsqueDoll"
+    },
+    "daiduo_3": {
+      "painting": "daiduo_3",
+      "name": "白羽的祈祷 "
     }
   },
   "nananpudun": {
@@ -3079,6 +2757,10 @@
     "sikula_4": {
       "painting": "sikula_4",
       "name": "侍女的裁决"
+    },
+    "sikula_h": {
+      "painting": "sikula_h",
+      "name": "花海中的无瑕誓约"
     }
   },
   "liwupu": {
@@ -3099,6 +2781,10 @@
     "keliaopeitela_2": {
       "painting": "keliaopeitela_2",
       "name": "星辰与玫瑰"
+    },
+    "keliaopeitela_3": {
+      "painting": "keliaopeitela_3",
+      "name": "清凉的祝福试炼"
     }
   },
   "telinida": {
@@ -3151,38 +2837,6 @@
     "lundun_g": {
       "painting": "lundun_g",
       "name": "伦敦.改"
-    }
-  },
-  "shiluopujun": {
-    "shiluopujun": {
-      "painting": "shiluopujun",
-      "name": "什罗普郡"
-    },
-    "shiluopujun_g": {
-      "painting": "shiluopujun_g",
-      "name": "什罗普郡.改"
-    }
-  },
-  "kente": {
-    "kente": {
-      "painting": "kente",
-      "name": "肯特"
-    }
-  },
-  "safuke": {
-    "safuke": {
-      "painting": "safuke",
-      "name": "萨福克"
-    },
-    "safuke_g": {
-      "painting": "safuke_g",
-      "name": "萨福克.改"
-    }
-  },
-  "nuofuke": {
-    "nuofuke": {
-      "painting": "nuofuke",
-      "name": "诺福克"
     }
   },
   "duosaitejun": {
@@ -3285,36 +2939,6 @@
     "fanji_3": {
       "painting": "fanji_3",
       "name": "武韵春华"
-    }
-  },
-  "hude": {
-    "hude": {
-      "painting": "hude",
-      "name": "胡德"
-    },
-    "hude_2": {
-      "painting": "hude_2",
-      "name": "照耀太阳的淑女"
-    },
-    "hude_3": {
-      "painting": "hude_3",
-      "name": "五彩的Glorius"
-    },
-    "hude_4": {
-      "painting": "hude_4",
-      "name": "晨曦的淑女"
-    },
-    "hude_5": {
-      "painting": "hude_5",
-      "name": "白马与皇家骑士"
-    },
-    "hude_6": {
-      "painting": "hude_6",
-      "name": "仅予一人的华宴"
-    },
-    "hude_h": {
-      "painting": "hude_h",
-      "name": "蔷薇恋诗"
     }
   },
   "shengwang_younv": {
@@ -3435,28 +3059,6 @@
       "name": "温莎的玫瑰"
     }
   },
-  "weiershiqinwang": {
-    "weiershiqinwang": {
-      "painting": "weiershiqinwang",
-      "name": "威尔士亲王"
-    },
-    "weiershiqinwang_2": {
-      "painting": "weiershiqinwang_2",
-      "name": "阳光照耀着温莎"
-    },
-    "weiershiqinwang_4": {
-      "painting": "weiershiqinwang_4",
-      "name": "皇家式风流"
-    },
-    "weiershiqinwang_3": {
-      "painting": "weiershiqinwang_3",
-      "name": "桂冠的胜利竞速"
-    },
-    "weiershiqinwang_5": {
-      "painting": "weiershiqinwang_5",
-      "name": "骑士旋律，少女星空"
-    }
-  },
   "yuekegongjue": {
     "yuekegongjue": {
       "painting": "yuekegongjue",
@@ -3473,6 +3075,10 @@
     "yuekegongjue_4": {
       "painting": "yuekegongjue_4",
       "name": "渊智的指路人"
+    },
+    "yuekegongjue_5": {
+      "painting": "yuekegongjue_5",
+      "name": "魅惑的夜之猎手"
     }
   },
   "hao": {
@@ -3681,6 +3287,10 @@
     "aerbien_4": {
       "painting": "aerbien_4",
       "name": "晨光里的事故"
+    },
+    "aerbien_5": {
+      "painting": "aerbien_5",
+      "name": "生涩的游戏时光"
     }
   },
   "texiusi": {
@@ -3987,72 +3597,6 @@
     "shenxue_4": {
       "painting": "shenxue_4",
       "name": "甜蜜的意外序曲"
-    }
-  },
-  "lingbo": {
-    "lingbo": {
-      "painting": "lingbo",
-      "name": "绫波"
-    },
-    "lingbo_2": {
-      "painting": "lingbo_2",
-      "name": "待宵的魔女"
-    },
-    "lingbo_4": {
-      "painting": "lingbo_4",
-      "name": "乐队型鬼神"
-    },
-    "lingbo_5": {
-      "painting": "lingbo_5",
-      "name": "新岁之鬼神"
-    },
-    "lingbo_6": {
-      "painting": "lingbo_6",
-      "name": "一式水手风制服"
-    },
-    "lingbo_9": {
-      "painting": "lingbo_9",
-      "name": "特殊潜入作战披风"
-    },
-    "lingbo_7": {
-      "painting": "lingbo_7",
-      "name": "冷静偶像·迷惑中"
-    },
-    "lingbo_h": {
-      "painting": "lingbo_h",
-      "name": "鬼神之华裳"
-    },
-    "lingbo_g": {
-      "painting": "lingbo_g",
-      "name": "绫波.改"
-    },
-    "lingbo_8": {
-      "painting": "lingbo_8",
-      "name": "新年的愿望"
-    },
-    "lingbo_10": {
-      "painting": "lingbo_10",
-      "name": "黯然礼装"
-    },
-    "lingbo_11": {
-      "painting": "lingbo_11",
-      "name": "微速战斗姿势"
-    },
-    "lingbo_13": {
-      "painting": "lingbo_13",
-      "name": "苍墨武鉴"
-    },
-    "lingbo_14": {
-      "painting": "lingbo_14",
-      "name": "可乐，加上努力？"
-    },
-    "lingbo_15": {
-      "painting": "lingbo_15",
-      "name": "跃动飞踢！"
-    },
-    "lingbo_16": {
-      "painting": "lingbo_16",
-      "name": "深蓝邀约"
     }
   },
   "xiao": {
@@ -4397,6 +3941,10 @@
     "daofeng_7": {
       "painting": "daofeng_7",
       "name": "白兔一动也不动"
+    },
+    "daofeng_8": {
+      "painting": "daofeng_8",
+      "name": "恋天使的呼唤"
     }
   },
   "shenfeng": {
@@ -5783,6 +5331,10 @@
     "weizhang_3": {
       "painting": "weizhang_3",
       "name": "愿望为“爱”"
+    },
+    "weizhang_h": {
+      "painting": "weizhang_h",
+      "name": "此刻，满溢的心意"
     }
   },
   "junhe": {
@@ -6036,7 +5588,7 @@
     },
     "xianghe_4": {
       "painting": "xianghe_4",
-      "name": "翔鹤"
+      "name": "飞雪织缘"
     },
     "xianghe_h": {
       "painting": "xianghe_h",
@@ -6119,6 +5671,10 @@
     "xinnong_6": {
       "painting": "xinnong_6",
       "name": "相融一梦"
+    },
+    "xinnong_h": {
+      "painting": "xinnong_h",
+      "name": "花下梦醒之约"
     }
   },
   "chicheng_younv": {
@@ -6194,7 +5750,7 @@
     },
     "baifeng_3": {
       "painting": "baifeng_3",
-      "name": "白凤"
+      "name": "晴雨狐嫁"
     }
   },
   "yunlong": {
@@ -6281,32 +5837,6 @@
     "i168_2": {
       "painting": "i168_2",
       "name": "祭典之日！"
-    }
-  },
-  "mingshi": {
-    "mingshi": {
-      "painting": "mingshi",
-      "name": "明石"
-    },
-    "mingshi_2": {
-      "painting": "mingshi_2",
-      "name": "正月，浴衣，赤字"
-    },
-    "mingshi_3": {
-      "painting": "mingshi_3",
-      "name": "黑猫来袭！"
-    },
-    "mingshi_4": {
-      "painting": "mingshi_4",
-      "name": "明石_在A1摊位喵！"
-    },
-    "mingshi_5": {
-      "painting": "mingshi_5",
-      "name": "欢迎光临Sofmap！"
-    },
-    "mingshi_h": {
-      "painting": "mingshi_h",
-      "name": "白猫的报恩"
     }
   },
   "i13": {
@@ -6479,68 +6009,6 @@
     "z21": {
       "painting": "z21",
       "name": "Z21"
-    }
-  },
-  "z23": {
-    "z23": {
-      "painting": "z23",
-      "name": "Z23"
-    },
-    "z23_2": {
-      "painting": "z23_2",
-      "name": "哲学讲师"
-    },
-    "z23_7": {
-      "painting": "z23_7",
-      "name": "非正式沙滩排球赛"
-    },
-    "z23_4": {
-      "painting": "z23_4",
-      "name": "标准笑容？"
-    },
-    "z23_3": {
-      "painting": "z23_3",
-      "name": "宴会上的优等生"
-    },
-    "z23_8": {
-      "painting": "z23_8",
-      "name": "新设基地・茶店体验"
-    },
-    "z23_5": {
-      "painting": "z23_5",
-      "name": "正经偶像·经纪人担当？"
-    },
-    "z23_6": {
-      "painting": "z23_6",
-      "name": "书架边的“风景”？"
-    },
-    "z23_h": {
-      "painting": "z23_h",
-      "name": "黑曜的嫁衣"
-    },
-    "z23_g": {
-      "painting": "z23_g",
-      "name": "Z23.改"
-    },
-    "z23_9": {
-      "painting": "z23_9",
-      "name": "秘密的起居室"
-    },
-    "z23_11": {
-      "painting": "z23_11",
-      "name": "薯条，以及笑容！"
-    },
-    "z23_10": {
-      "painting": "z23_10",
-      "name": "强化失败？！"
-    },
-    "z23_12": {
-      "painting": "z23_12",
-      "name": "舞会与黑蔷薇"
-    },
-    "z23_13": {
-      "painting": "z23_13",
-      "name": "案上墨戏"
     }
   },
   "z24": {
@@ -6865,44 +6333,6 @@
       "name": "放学后的等待"
     }
   },
-  "ougen": {
-    "ougen": {
-      "painting": "ougen",
-      "name": "欧根亲王"
-    },
-    "ougen_2": {
-      "painting": "ougen_2",
-      "name": "永不褪色的笑容"
-    },
-    "ougen_3": {
-      "painting": "ougen_3",
-      "name": "百花缭乱"
-    },
-    "ougen_4": {
-      "painting": "ougen_4",
-      "name": "Wein Kornblume"
-    },
-    "ougen_5": {
-      "painting": "ougen_5",
-      "name": "Final Lap"
-    },
-    "ougen_6": {
-      "painting": "ougen_6",
-      "name": "沉醉于夜"
-    },
-    "ougen_7": {
-      "painting": "ougen_7",
-      "name": "闪耀达阵！"
-    },
-    "ougen_8": {
-      "painting": "ougen_8",
-      "name": "微醺与试探的距离"
-    },
-    "ougen_h": {
-      "painting": "ougen_h",
-      "name": "命运交响曲"
-    }
-  },
   "deyizhi": {
     "deyizhi": {
       "painting": "deyizhi",
@@ -7014,7 +6444,7 @@
     },
     "yueke_ger_4": {
       "painting": "yueke_ger_4",
-      "name": "约克"
+      "name": "幻夜绮舞"
     }
   },
   "ougen_younv": {
@@ -7429,6 +6859,10 @@
     "u556_3": {
       "painting": "u556_3",
       "name": "Cruiserush Knight"
+    },
+    "u556_4": {
+      "painting": "u556_4",
+      "name": "小恶魔女仆的限定芭菲"
     }
   },
   "u73": {
@@ -8701,6 +8135,16 @@
       "name": "特殊的亲密预演"
     }
   },
+  "moluotuofu": {
+    "moluotuofu": {
+      "painting": "moluotuofu",
+      "name": "莫洛托夫"
+    },
+    "moluotuofu_2": {
+      "painting": "moluotuofu_2",
+      "name": "水上微醺"
+    }
+  },
   "aoliege": {
     "aoliege": {
       "painting": "aoliege",
@@ -8873,6 +8317,26 @@
       "name": "温煦晨光"
     }
   },
+  "xinuopu": {
+    "xinuopu": {
+      "painting": "xinuopu",
+      "name": "锡诺普"
+    },
+    "xinuopu_2": {
+      "painting": "xinuopu_2",
+      "name": "沉溺妄想"
+    }
+  },
+  "maliyahuanghou": {
+    "maliyahuanghou": {
+      "painting": "maliyahuanghou",
+      "name": "玛丽亚皇后"
+    },
+    "maliyahuanghou_2": {
+      "painting": "maliyahuanghou_2",
+      "name": "摇曳风情"
+    }
+  },
   "fuerjia": {
     "fuerjia": {
       "painting": "fuerjia",
@@ -9011,6 +8475,20 @@
       "name": "鲁莽(μ兵装)"
     }
   },
+  "kongxiang": {
+    "kongxiang": {
+      "painting": "kongxiang",
+      "name": "空想"
+    },
+    "kongxiang_2": {
+      "painting": "kongxiang_2",
+      "name": "怦然心动！"
+    },
+    "kongxiang_3": {
+      "painting": "kongxiang_3",
+      "name": "怦然心动！"
+    }
+  },
   "aimierbeierding": {
     "aimierbeierding": {
       "painting": "aimierbeierding",
@@ -9049,6 +8527,10 @@
     "shengnvzhende_3": {
       "painting": "shengnvzhende_3",
       "name": "灯火佳期，江河共许"
+    },
+    "shengnvzhende_4": {
+      "painting": "shengnvzhende_4",
+      "name": "演出“魔法”练习中"
     }
   },
   "jishang": {
@@ -9077,6 +8559,16 @@
     "digaiteluyin_2": {
       "painting": "digaiteluyin_2",
       "name": "温泉边的捕食者"
+    }
+  },
+  "qiaozhilaige": {
+    "qiaozhilaige": {
+      "painting": "qiaozhilaige",
+      "name": "乔治·莱格"
+    },
+    "qiaozhilaige_2": {
+      "painting": "qiaozhilaige_2",
+      "name": "失控边缘"
     }
   },
   "xufulun": {
@@ -9163,6 +8655,24 @@
     "aersasi_3": {
       "painting": "aersasi_3",
       "name": "圣宵之鬼的微醺"
+    },
+    "aersasi_4": {
+      "painting": "aersasi_4",
+      "name": "受缚的幻梦"
+    },
+    "aersasi_5": {
+      "painting": "aersasi_5",
+      "name": "受缚的幻梦"
+    }
+  },
+  "nuomandi": {
+    "nuomandi": {
+      "painting": "nuomandi",
+      "name": "诺曼底"
+    },
+    "nuomandi_2": {
+      "painting": "nuomandi_2",
+      "name": "今夜，由谁征服？"
     }
   },
   "beilaosenlin": {
@@ -9207,6 +8717,10 @@
     "banerwei_3": {
       "painting": "banerwei_3",
       "name": "清凉的甜蜜滋味"
+    },
+    "banerwei_4": {
+      "painting": "banerwei_4",
+      "name": "风中的纯白絮语"
     }
   },
   "xukufu": {
@@ -9281,6 +8795,16 @@
     "wokelan_4": {
       "painting": "wokelan_4",
       "name": "异世界的“不速之客”"
+    }
+  },
+  "kasaer": {
+    "kasaer": {
+      "painting": "kasaer",
+      "name": "卡萨尔"
+    },
+    "kasaer_2": {
+      "painting": "kasaer_2",
+      "name": "今夜，大闹一场！"
     }
   },
   "kaiersheng": {
@@ -9391,6 +8915,16 @@
       "name": "伞下的守护"
     }
   },
+  "qishibaoluo": {
+    "qishibaoluo": {
+      "painting": "qishibaoluo",
+      "name": "骑士保罗"
+    },
+    "qishibaoluo_2": {
+      "painting": "qishibaoluo_2",
+      "name": "吧台下，避难中——"
+    }
+  },
   "jialisuoniye": {
     "jialisuoniye": {
       "painting": "jialisuoniye",
@@ -9445,6 +8979,10 @@
     "aerjiliya_3": {
       "painting": "aerjiliya_3",
       "name": "红桃皇后的审判"
+    },
+    "aerjiliya_4": {
+      "painting": "aerjiliya_4",
+      "name": "严厉女仆不严厉"
     }
   },
   "dipulaikesi": {
@@ -9559,6 +9097,10 @@
     "qisheng_2": {
       "painting": "qisheng_2",
       "name": "相依偎的温度"
+    },
+    "qisheng_3": {
+      "painting": "qisheng_3",
+      "name": "秽翼天使"
     }
   },
   "huangjiacaifu": {
@@ -9596,11 +9138,11 @@
     },
     "jinluhao_3": {
       "painting": "jinluhao_3",
-      "name": "金鹿号"
+      "name": "微笑的白色魅影"
     },
     "jinluhao_4": {
       "painting": "jinluhao_4",
-      "name": "金鹿号"
+      "name": "微笑的白色魅影"
     }
   },
   "mali": {
@@ -9695,6 +9237,10 @@
     "anninvwang_2": {
       "painting": "anninvwang_2",
       "name": "隐秘之拥的呼唤"
+    },
+    "anninvwang_3": {
+      "painting": "anninvwang_3",
+      "name": "堕翼之诱"
     }
   },
   "laimuhao": {
@@ -9735,6 +9281,56 @@
     "maoxianhao_2": {
       "painting": "maoxianhao_2",
       "name": "多疑领主的晚宴"
+    }
+  },
+  "shuixinghao": {
+    "shuixinghao": {
+      "painting": "shuixinghao",
+      "name": "水星号"
+    },
+    "shuixinghao_2": {
+      "painting": "shuixinghao_2",
+      "name": "天使降临之日"
+    }
+  },
+  "tiejiaohao": {
+    "tiejiaohao": {
+      "painting": "tiejiaohao",
+      "name": "铁角号"
+    },
+    "tiejiaohao_2": {
+      "painting": "tiejiaohao_2",
+      "name": "迷惘的堕天使"
+    }
+  },
+  "sailimiye": {
+    "sailimiye": {
+      "painting": "sailimiye",
+      "name": "塞利米耶号"
+    },
+    "sailimiye_2": {
+      "painting": "sailimiye_2",
+      "name": "自投罗网的预言家？"
+    }
+  },
+  "changshehao": {
+    "changshehao": {
+      "painting": "changshehao",
+      "name": "长蛇号"
+    },
+    "changshehao_2": {
+      "painting": "changshehao_2",
+      "name": "纯白的捕食者"
+    }
+  },
+  "leiyierbei": {
+    "leiyierbei": {
+      "painting": "leiyierbei",
+      "name": "雷伊尔·贝号"
+    },
+    "leiyierbei_2": {
+      "painting": "leiyierbei_2",
+      "name": "偶像天使☆闪耀练习中！"
     }
   },
   "lieren_alter": {
@@ -9807,6 +9403,24 @@
     "bulisituoer_alter": {
       "painting": "bulisituoer_alter",
       "name": "布里斯托尔·META"
+    }
+  },
+  "lingmin_alter": {
+    "lingmin_alter": {
+      "painting": "lingmin_alter",
+      "name": "灵敏·META"
+    }
+  },
+  "kaiersheng_alter": {
+    "kaiersheng_alter": {
+      "painting": "kaiersheng_alter",
+      "name": "凯尔圣·META"
+    }
+  },
+  "kebu_alter": {
+    "kebu_alter": {
+      "painting": "kebu_alter",
+      "name": "可怖·META"
     }
   },
   "hailunna_alter": {
@@ -10025,6 +9639,12 @@
     "gangute_alter": {
       "painting": "gangute_alter",
       "name": "甘古特·META"
+    }
+  },
+  "kelaimengsuo_alter": {
+    "kelaimengsuo_alter": {
+      "painting": "kelaimengsuo_alter",
+      "name": "克莱蒙梭·META"
     }
   },
   "feiying_alter": {
@@ -11057,6 +10677,26 @@
       "name": "须臾的休憩"
     }
   },
+  "lilisha": {
+    "lilisha": {
+      "painting": "lilisha",
+      "name": "莉莉艾露 天使空降队/理理沙"
+    },
+    "lilisha_2": {
+      "painting": "lilisha_2",
+      "name": "身心皆奉"
+    }
+  },
+  "jumeihuali": {
+    "jumeihuali": {
+      "painting": "jumeihuali",
+      "name": "美莉艾拉 天使空降队/美花莉"
+    },
+    "jumeihuali_2": {
+      "painting": "jumeihuali_2",
+      "name": "献给幸运的你"
+    }
+  },
   "haiwangxing": {
     "haiwangxing": {
       "painting": "haiwangxing",
@@ -11308,7 +10948,7 @@
     },
     "chaijun_6": {
       "painting": "chaijun_6",
-      "name": "柴郡"
+      "name": "柴郡猫的童话书迷宫"
     },
     "chaijun_h": {
       "painting": "chaijun_h",
@@ -11615,6 +11255,10 @@
     "dashan_2": {
       "painting": "dashan_2",
       "name": "祈愿的巫女兔"
+    },
+    "dashan_3": {
+      "painting": "dashan_3",
+      "name": "恶魔少女天使心"
     }
   },
   "nabulesi": {
@@ -11625,6 +11269,10 @@
     "nabulesi_2": {
       "painting": "nabulesi_2",
       "name": "Dreamy Night"
+    },
+    "nabulesi_3": {
+      "painting": "nabulesi_3",
+      "name": "误入纯白迷途"
     }
   },
   "naximofu": {
@@ -11709,30 +11357,54 @@
     "makesi": {
       "painting": "makesi",
       "name": "马克斯·殷麦曼"
+    },
+    "makesi_2": {
+      "painting": "makesi_2",
+      "name": "宝藏与守护之龙"
     }
   },
   "dengken": {
     "dengken": {
       "painting": "dengken",
       "name": "邓肯"
+    },
+    "dengken_2": {
+      "painting": "dengken_2",
+      "name": "寻觅秘密的兔女郎"
+    },
+    "dengken_2_asmr": {
+      "painting": "dengken_2_asmr",
+      "name": "寻觅秘密的兔女郎"
     }
   },
   "gaoliang": {
     "gaoliang": {
       "painting": "gaoliang",
       "name": "高梁"
+    },
+    "gaoliang_2": {
+      "painting": "gaoliang_2",
+      "name": "新巢，对饮，不眠夜"
     }
   },
   "baofengyu": {
     "baofengyu": {
       "painting": "baofengyu",
       "name": "暴风雨"
+    },
+    "baofengyu_2": {
+      "painting": "baofengyu_2",
+      "name": "兔女郎的秘密空间"
     }
   },
   "waerpalaisuo": {
     "waerpalaisuo": {
       "painting": "waerpalaisuo",
       "name": "瓦尔帕莱索"
+    },
+    "waerpalaisuo_3": {
+      "painting": "waerpalaisuo_3",
+      "name": "独享偏爱"
     }
   }
 }

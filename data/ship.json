@@ -41,39 +41,11 @@
     "rarity": 2,
     "nationality": 1
   },
-  "gelideli": {
-    "painting": "gelideli",
-    "name": "格里德利",
-    "type": 1,
-    "rarity": 3,
-    "nationality": 1
-  },
-  "keleiwen": {
-    "painting": "keleiwen",
-    "name": "克雷文",
-    "type": 1,
-    "rarity": 2,
-    "nationality": 1
-  },
-  "maikaoer": {
-    "painting": "maikaoer",
-    "name": "麦考尔",
-    "type": 1,
-    "rarity": 2,
-    "nationality": 1
-  },
   "moli": {
     "painting": "moli",
     "name": "莫里",
     "type": 1,
     "rarity": 4,
-    "nationality": 1
-  },
-  "fulaiche": {
-    "painting": "fulaiche",
-    "name": "弗莱彻",
-    "type": 1,
-    "rarity": 3,
     "nationality": 1
   },
   "bote": {
@@ -88,13 +60,6 @@
     "name": "查尔斯·奥斯本",
     "type": 1,
     "rarity": 4,
-    "nationality": 1
-  },
-  "saqieer": {
-    "painting": "saqieer",
-    "name": "撒切尔",
-    "type": 1,
-    "rarity": 3,
     "nationality": 1
   },
   "aolike": {
@@ -121,27 +86,6 @@
   "bensen": {
     "painting": "bensen",
     "name": "本森",
-    "type": 1,
-    "rarity": 3,
-    "nationality": 1
-  },
-  "lafei": {
-    "painting": "lafei",
-    "name": "拉菲",
-    "type": 1,
-    "rarity": 4,
-    "nationality": 1
-  },
-  "ximusi": {
-    "painting": "ximusi",
-    "name": "西姆斯",
-    "type": 1,
-    "rarity": 3,
-    "nationality": 1
-  },
-  "haman": {
-    "painting": "haman",
-    "name": "哈曼",
     "type": 1,
     "rarity": 3,
     "nationality": 1
@@ -601,37 +545,9 @@
     "rarity": 2,
     "nationality": 1
   },
-  "beianpudun": {
-    "painting": "beianpudun",
-    "name": "北安普敦",
-    "type": 3,
-    "rarity": 3,
-    "nationality": 1
-  },
-  "zhijiage": {
-    "painting": "zhijiage",
-    "name": "芝加哥",
-    "type": 3,
-    "rarity": 3,
-    "nationality": 1
-  },
   "xiusidun": {
     "painting": "xiusidun",
     "name": "休斯敦",
-    "type": 3,
-    "rarity": 4,
-    "nationality": 1
-  },
-  "botelan": {
-    "painting": "botelan",
-    "name": "波特兰",
-    "type": 3,
-    "rarity": 3,
-    "nationality": 1
-  },
-  "bolisi": {
-    "painting": "bolisi",
-    "name": "印第安纳波利斯",
     "type": 3,
     "rarity": 4,
     "nationality": 1
@@ -853,13 +769,6 @@
     "rarity": 5,
     "nationality": 1
   },
-  "changdao": {
-    "painting": "changdao",
-    "name": "长岛",
-    "type": 6,
-    "rarity": 3,
-    "nationality": 1
-  },
   "boge": {
     "painting": "boge",
     "name": "博格",
@@ -914,13 +823,6 @@
     "name": "企业",
     "type": 7,
     "rarity": 5,
-    "nationality": 1
-  },
-  "dahuangfeng": {
-    "painting": "dahuangfeng",
-    "name": "大黄蜂",
-    "type": 7,
-    "rarity": 4,
     "nationality": 1
   },
   "hufeng": {
@@ -1126,13 +1028,6 @@
     "rarity": 6,
     "nationality": 1
   },
-  "nvjiang": {
-    "painting": "nvjiang",
-    "name": "女将",
-    "type": 1,
-    "rarity": 3,
-    "nationality": 2
-  },
   "akasita": {
     "painting": "akasita",
     "name": "阿卡司塔",
@@ -1161,39 +1056,11 @@
     "rarity": 2,
     "nationality": 2
   },
-  "huixing": {
-    "painting": "huixing",
-    "name": "彗星",
-    "type": 1,
-    "rarity": 2,
-    "nationality": 2
-  },
-  "xinyue": {
-    "painting": "xinyue",
-    "name": "新月",
-    "type": 1,
-    "rarity": 2,
-    "nationality": 2
-  },
-  "xiaotiane": {
-    "painting": "xiaotiane",
-    "name": "小天鹅",
-    "type": 1,
-    "rarity": 2,
-    "nationality": 2
-  },
   "huti": {
     "painting": "huti",
     "name": "狐提",
     "type": 1,
     "rarity": 2,
-    "nationality": 2
-  },
-  "mingyunnvshen": {
-    "painting": "mingyunnvshen",
-    "name": "命运女神",
-    "type": 1,
-    "rarity": 3,
     "nationality": 2
   },
   "gelunweier": {
@@ -1241,20 +1108,6 @@
   "lieren": {
     "painting": "lieren",
     "name": "猎人",
-    "type": 1,
-    "rarity": 3,
-    "nationality": 2
-  },
-  "biaoqiang": {
-    "painting": "biaoqiang",
-    "name": "标枪",
-    "type": 1,
-    "rarity": 4,
-    "nationality": 2
-  },
-  "tianhou": {
-    "painting": "tianhou",
-    "name": "天后",
     "type": 1,
     "rarity": 3,
     "nationality": 2
@@ -1616,34 +1469,6 @@
     "rarity": 4,
     "nationality": 2
   },
-  "shiluopujun": {
-    "painting": "shiluopujun",
-    "name": "什罗普郡",
-    "type": 3,
-    "rarity": 3,
-    "nationality": 2
-  },
-  "kente": {
-    "painting": "kente",
-    "name": "肯特",
-    "type": 3,
-    "rarity": 3,
-    "nationality": 2
-  },
-  "safuke": {
-    "painting": "safuke",
-    "name": "萨福克",
-    "type": 3,
-    "rarity": 3,
-    "nationality": 2
-  },
-  "nuofuke": {
-    "painting": "nuofuke",
-    "name": "诺福克",
-    "type": 3,
-    "rarity": 3,
-    "nationality": 2
-  },
   "duosaitejun": {
     "painting": "duosaitejun",
     "name": "多塞特郡",
@@ -1707,13 +1532,6 @@
     "rarity": 3,
     "nationality": 2
   },
-  "hude": {
-    "painting": "hude",
-    "name": "胡德",
-    "type": 4,
-    "rarity": 5,
-    "nationality": 2
-  },
   "shengwang_younv": {
     "painting": "shengwang_younv",
     "name": "小声望",
@@ -1759,13 +1577,6 @@
   "qiaozhiwushi": {
     "painting": "qiaozhiwushi",
     "name": "英王乔治五世",
-    "type": 5,
-    "rarity": 5,
-    "nationality": 2
-  },
-  "weiershiqinwang": {
-    "painting": "weiershiqinwang",
-    "name": "威尔士亲王",
     "type": 5,
     "rarity": 5,
     "nationality": 2
@@ -1990,13 +1801,6 @@
   "shenxue": {
     "painting": "shenxue",
     "name": "深雪",
-    "type": 1,
-    "rarity": 4,
-    "nationality": 3
-  },
-  "lingbo": {
-    "painting": "lingbo",
-    "name": "绫波",
     "type": 1,
     "rarity": 4,
     "nationality": 3
@@ -3079,13 +2883,6 @@
     "rarity": 5,
     "nationality": 3
   },
-  "mingshi": {
-    "painting": "mingshi",
-    "name": "明石",
-    "type": 12,
-    "rarity": 5,
-    "nationality": 3
-  },
   "i13": {
     "painting": "i13",
     "name": "伊13",
@@ -3196,13 +2993,6 @@
     "name": "Z21",
     "type": 1,
     "rarity": 2,
-    "nationality": 4
-  },
-  "z23": {
-    "painting": "z23",
-    "name": "Z23",
-    "type": 1,
-    "rarity": 4,
     "nationality": 4
   },
   "z24": {
@@ -3362,13 +3152,6 @@
   "bulvxieer": {
     "painting": "bulvxieer",
     "name": "布吕歇尔",
-    "type": 3,
-    "rarity": 5,
-    "nationality": 4
-  },
-  "ougen": {
-    "painting": "ougen",
-    "name": "欧根亲王",
     "type": 3,
     "rarity": 5,
     "nationality": 4
@@ -4262,6 +4045,13 @@
     "rarity": 5,
     "nationality": 7
   },
+  "moluotuofu": {
+    "painting": "moluotuofu",
+    "name": "莫洛托夫",
+    "type": 2,
+    "rarity": 5,
+    "nationality": 7
+  },
   "aoliege": {
     "painting": "aoliege",
     "name": "奥列格",
@@ -4360,6 +4150,20 @@
     "rarity": 5,
     "nationality": 7
   },
+  "xinuopu": {
+    "painting": "xinuopu",
+    "name": "锡诺普",
+    "type": 5,
+    "rarity": 5,
+    "nationality": 7
+  },
+  "maliyahuanghou": {
+    "painting": "maliyahuanghou",
+    "name": "玛丽亚皇后",
+    "type": 5,
+    "rarity": 4,
+    "nationality": 7
+  },
   "fuerjia": {
     "painting": "fuerjia",
     "name": "伏尔加",
@@ -4437,6 +4241,13 @@
     "rarity": 4,
     "nationality": 8
   },
+  "kongxiang": {
+    "painting": "kongxiang",
+    "name": "空想",
+    "type": 1,
+    "rarity": 6,
+    "nationality": 8
+  },
   "aimierbeierding": {
     "painting": "aimierbeierding",
     "name": "埃米尔·贝尔汀",
@@ -4463,6 +4274,13 @@
     "name": "迪盖·特鲁因",
     "type": 2,
     "rarity": 4,
+    "nationality": 8
+  },
+  "qiaozhilaige": {
+    "painting": "qiaozhilaige",
+    "name": "乔治·莱格",
+    "type": 2,
+    "rarity": 5,
     "nationality": 8
   },
   "xufulun": {
@@ -4510,6 +4328,13 @@
   "aersasi": {
     "painting": "aersasi",
     "name": "阿尔萨斯",
+    "type": 5,
+    "rarity": 6,
+    "nationality": 8
+  },
+  "nuomandi": {
+    "painting": "nuomandi",
+    "name": "诺曼底",
     "type": 5,
     "rarity": 6,
     "nationality": 8
@@ -4577,6 +4402,13 @@
     "rarity": 4,
     "nationality": 9
   },
+  "kasaer": {
+    "painting": "kasaer",
+    "name": "卡萨尔",
+    "type": 1,
+    "rarity": 4,
+    "nationality": 9
+  },
   "kaiersheng": {
     "painting": "kaiersheng",
     "name": "凯尔圣",
@@ -4631,6 +4463,13 @@
     "name": "果敢",
     "type": 1,
     "rarity": 5,
+    "nationality": 9
+  },
+  "qishibaoluo": {
+    "painting": "qishibaoluo",
+    "name": "骑士保罗",
+    "type": 1,
+    "rarity": 4,
     "nationality": 9
   },
   "jialisuoniye": {
@@ -4836,6 +4675,41 @@
     "rarity": 4,
     "nationality": 96
   },
+  "shuixinghao": {
+    "painting": "shuixinghao",
+    "name": "水星号",
+    "type": 23,
+    "rarity": 5,
+    "nationality": 96
+  },
+  "tiejiaohao": {
+    "painting": "tiejiaohao",
+    "name": "铁角号",
+    "type": 22,
+    "rarity": 5,
+    "nationality": 96
+  },
+  "sailimiye": {
+    "painting": "sailimiye",
+    "name": "塞利米耶号",
+    "type": 24,
+    "rarity": 5,
+    "nationality": 96
+  },
+  "changshehao": {
+    "painting": "changshehao",
+    "name": "长蛇号",
+    "type": 23,
+    "rarity": 4,
+    "nationality": 96
+  },
+  "leiyierbei": {
+    "painting": "leiyierbei",
+    "name": "雷伊尔·贝号",
+    "type": 24,
+    "rarity": 4,
+    "nationality": 96
+  },
   "lieren_alter": {
     "painting": "lieren_alter",
     "name": "猎人·META",
@@ -4916,6 +4790,27 @@
   "bulisituoer_alter": {
     "painting": "bulisituoer_alter",
     "name": "布里斯托尔·META",
+    "type": 1,
+    "rarity": 5,
+    "nationality": 97
+  },
+  "lingmin_alter": {
+    "painting": "lingmin_alter",
+    "name": "灵敏·META",
+    "type": 1,
+    "rarity": 4,
+    "nationality": 97
+  },
+  "kaiersheng_alter": {
+    "painting": "kaiersheng_alter",
+    "name": "凯尔圣·META",
+    "type": 1,
+    "rarity": 4,
+    "nationality": 97
+  },
+  "kebu_alter": {
+    "painting": "kebu_alter",
+    "name": "可怖·META",
     "type": 1,
     "rarity": 5,
     "nationality": 97
@@ -5161,6 +5056,13 @@
   "gangute_alter": {
     "painting": "gangute_alter",
     "name": "甘古特·META",
+    "type": 5,
+    "rarity": 5,
+    "nationality": 97
+  },
+  "kelaimengsuo_alter": {
+    "painting": "kelaimengsuo_alter",
+    "name": "克莱蒙梭·META",
     "type": 5,
     "rarity": 5,
     "nationality": 97
@@ -5941,6 +5843,20 @@
     "type": 2,
     "rarity": 5,
     "nationality": 117
+  },
+  "lilisha": {
+    "painting": "lilisha",
+    "name": "莉莉艾露 天使空降队/理理沙",
+    "type": 6,
+    "rarity": 5,
+    "nationality": 118
+  },
+  "jumeihuali": {
+    "painting": "jumeihuali",
+    "name": "美莉艾拉 天使空降队/美花莉",
+    "type": 2,
+    "rarity": 5,
+    "nationality": 118
   },
   "haiwangxing": {
     "painting": "haiwangxing",
